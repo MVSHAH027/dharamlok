@@ -1,0 +1,7 @@
+{
+  "name": "Dharmlok Digital Companion",
+  "description": "An AI-powered companion for the Dharmlok magazine from Gujarat Samachar, offering translations, summaries, audio narrations, and visual infographics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
